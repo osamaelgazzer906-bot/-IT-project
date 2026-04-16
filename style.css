@@ -1,0 +1,46 @@
+body {
+    background-color: aqua;
+    
+   
+}
+form{
+    padding:10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    justify-content: center;
+    align-items: 100vh;
+}
+ul{
+    margin: 0;
+    padding: 0;
+}
+div{
+
+    background-color:bisque;
+    display: flex;
+    justify-content: center;
+    height: 200px;
+    padding: 0;
+}
+h1{
+    color:white;
+}
+section{
+    display: flex;
+    justify-content: center;
+    color: white;
+}
+a{
+    color :white;
+    text-decoration: none;
+    padding: 5px;
+}
+ul{
+    list-style: none;
+    display: flex;
+}
+table tr td{
+    padding: 5px;
+}
+    
